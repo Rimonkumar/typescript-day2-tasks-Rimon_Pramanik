@@ -1,0 +1,21 @@
+{
+  "name": "day2",
+  "version": "1.0.0",
+  "main": "task1.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rimonkumar/typescript-day2-tasks-Rimon_Pramanik.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "types": "./task1.d.ts",
+  "bugs": {
+    "url": "https://github.com/Rimonkumar/typescript-day2-tasks-Rimon_Pramanik/issues"
+  },
+  "homepage": "https://github.com/Rimonkumar/typescript-day2-tasks-Rimon_Pramanik#readme",
+  "description": ""
+}
